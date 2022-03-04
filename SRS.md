@@ -2,10 +2,10 @@ Tourist Guide Website
 Software Requirement Specification
 
 Prepared by:
-Shithi Chowdhury 	1812018042
-Soumik Sarker	        1811731042
-Jannatul Ferdous Eusha	1821801042
-Tazriana Shahrin	1812026042
+Shithi Chowdhury 	1812018042,
+Soumik Sarker	        1811731042,
+Jannatul Ferdous Eusha	1821801042,
+Tazriana Shahrin	1812026042,
 
 
 1.1 Purpose:
