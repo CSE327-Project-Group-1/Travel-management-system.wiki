@@ -1,12 +1,6 @@
 Tourist Guide Website
 Software Requirement Specification
 
-Prepared by:
-Shithi Chowdhury 	1812018042,
-Soumik Sarker	        1811731042,
-Jannatul Ferdous Eusha	1821801042,
-Tazriana Shahrin	1812026042,
-
 
 1.1 Purpose:
 This website deals with the problems that a person faces when planning to go out on a tour. For example – hotel reservation, Hotel facilities and Guide Selection, etc. For our project, we propose the development of a web-based tourist guide website, which provides the user with fast and reliable communication between the agency and customers. It lets the user manage destinations and custom routes, book tickets online for both vehicles and hotels, and makes it easier and beneficial for customers and service providers altogether. 
