@@ -2,7 +2,6 @@
 ## **Software Requirement Specification**
 
 ## **1. Introduction**
-
 ### **1.1 Purpose:**
 This website deals with the problems that a person faces when planning to go out on a tour. For example – hotel reservation, Hotel facilities and Guide Selection, etc. For our project, we propose the development of a web-based tourist guide website, which provides the user with fast and reliable communication between the agency and customers. It lets the user manage destinations and custom routes, book tickets online for both vehicles and hotels, and makes it easier and beneficial for customers and service providers altogether. 
 
@@ -24,6 +23,7 @@ The goal of our project is to make traveling a lot easier and less time-consumin
 ### **1.5 Risk Definitions:**
 Website hacking and unprotected web services are the main risks of this project. There are many hackers who can breach the network of a website. SQL injection is also dangerous because hackers may get access to a database and steal the information of the user and the administrator of the website.
 
+
 ## **2. Overall Description**
 ### **2.1 User Classes and Characteristics:**
 For our project, we are considering four user classes. They are-
@@ -36,11 +36,14 @@ Travelers and hotel managers are our primary users. Travel agencies and restaura
 
 **Primary Users:**
 1. Traveler: Travelers are our main focus in this project. We’ve designed this project, especially thinking of the advantages of the travelers. We’ve listed out the possible necessities they’ll face while they travel. We tried to include all those facilities in different features. Through our website, they’ll get a complete package of services by signing up on it. They can choose a hotel manager and book rooms for them. They can also get help from travel agencies who can help with information and provide travel vehicle services. The travelers can also get food services through different restaurants that use our website. They can choose from their menu and make online purchases delivered to their requested destination.
+
 2. Hotel Manager: Hotel managers are another primary user. A significant section of their customer will use our services. Also, due to being a user of our website, they’ll get more online booking offers. The travelers will choose hotel managers through us and the hotel managers will approve their booking confirmation. They’ll also update the vacant room numbering for the users to see. Basically, they’ll be in charge of handling all the facilities the hotel would provide the travelers.
 
 **Secondary Users:**
 1. Travel agencies: For the ease of the travelers, we’ve included travel agencies in our service system. Travelers sometimes require more information regarding the places they plan to visit. Travel agencies can help them with this. They can answer all their queries online through our website. They can help travelers with providing travel routes and vehicles. If needed they can also provide travel guides if the traveler requests.
+
 2. Restaurant Manager: Restaurant managers will be in charge of providing the travelers with their food items. Travelers will choose from their menu dashboard and will make the purchase. The menu dashboard will provide details about their food and services. If they add any new food to their menu they can add, upload or update the menu. 
+
 
 ### **2.2 User Needs:**
 We have 4 types of user classes using our service. They all have different purposes and needs. The primary and most important class is the travelers. The whole concept of this website was to make the traveling experience more thrilling and enjoyable for the users. It’ll make traveling a lot easier considering travelers has to categorize a lot of necessities. They’ve to calculate the hotel booking cost, vacancy, weather, travel cost, food expense, and many other things.
@@ -53,10 +56,16 @@ It’s quite hectic to gather all the information scattered all over. But from o
 4. Laravel
 
 ### **2.4 Constraints:**
-As we are newbies to these kinds of projects, we will have to learn new languages. After learning these languages, we can face new obstacles along the way.
+1. We are trying to create a website. So we have to learn laravel language to use as a framework.
+2. We have basic knowledge about HTML, CSS, PHP, JS. So, now we will try to gather more knowledge about these languages.
+3. We will try to show some progress every week.
 
 ### **2.5 Assumptions:**
-We want to implement chat system and payment feature on our website. But its highly possible that we can’t do it because of time shortage. We also want to insert an option of the deliveryman, who will deliver the food from restaurants to tourists. However, we will try our level best to implement these.
+1. All users will have a stable internet connection, usable device, and browser.
+2. All users will have valid information.
+3. Travel agencies as users will have to have knowledge of the cities and tourist spots.
+4. Restaurant managers and hotel managers as users will have to keep updating their services.
+
 
 ## **3. Requirements**
 ### **3.1 Functional Requirements:**
@@ -81,10 +90,10 @@ Mr. X is a tourist who already has an account. Now he wants to eat something but
 3. There he can find many foods and order them.
 
 #### **Use story 4:**
-Mr. X is an agency owner who also owns the travel management site. He needs regular update from the site. 
-1. First of all, he has to create an account using his name, email, address, phone number, password etc. If any info isn’t fulfilling our requirements, he will be redirected to signup page again. If he successfully creates an account, he will be redirected to tourist dashboard where he will see options like search, profile, booking history etc.
-2. If he already has an account, he can login simply using email and password. If he fails to login, he will be redirected to the login page again. If he successfully login, he will see tourist dashboard.
-3. He can get transaction details from transactions table to calculate profits. 
+Mr. X is an agency owner who also owns the travel management site. He needs a regular update from the site. 
+1. First of all, he has to create an account using his name, email, address, phone number, password, etc. If any info isn’t fulfilling our requirements, he will be redirected to the signup page again. If he successfully creates an account, he will be redirected to the tourist dashboard where he will see options like search, profile, booking history, etc.
+2. If he already has an account, he can log in simply using his email and password. If he fails to login, he will be redirected to the login page again. If he successfully login, he will see the tourist dashboard.
+3. He can get transaction details from the transactions table to calculate profits. 
 4. He can get booking details from the database to pass those to the hotel and transport authority.
 
 #### **Use story 5:**
@@ -114,7 +123,7 @@ Mr. X is a tourist who already has an account and would like to make the payment
 
 ### **3.2 Non-Functional Requirements:**
 1. **Performance:** We are building a dynamic website. we will make sure it has a great response time, perform faster than other websites.
-2. **Safety:** In our website, we will provide strong security so third parties could not make any differences there.
+2. **Safety:** On our website, we will provide strong security so third parties could not make any differences there.
 3. **Security:** The users of our service will have strong password requirements that they must fulfill. As all the given information will be  
              confidential to us there won’t be any breaching of the rules and regulations. This way the profiles will be secure to the users. We’ll 
              follow strict protocols to fend off any cyberattack that may come to our website.
