@@ -14,8 +14,6 @@
 ### **booking page**
 ![3](https://user-images.githubusercontent.com/63233862/159038065-366ad1c4-5563-4a38-b4a1-d18ea0521047.png)
 ### **payment page**
-![3](https://user-images.githubusercontent.com/63233862/159038196-dbca21cd-0703-45c6-895f-f8e0041858b7.png)
-### ****
 ![4)](https://user-images.githubusercontent.com/63233862/159038451-92c2a31a-493e-4ff6-b357-17332568b9a2.png)
 ### **Online payment**
 ![5](https://user-images.githubusercontent.com/63233862/159038476-d5b3196c-c5e0-461e-8606-bb84af2a11fe.png)
