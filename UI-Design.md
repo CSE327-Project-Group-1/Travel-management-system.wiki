@@ -7,3 +7,18 @@
 ![Restaurant_info](https://user-images.githubusercontent.com/89207587/159037065-eae161af-b3a5-4cb3-a44d-71e3de25311b.png)
 
 ## **Tourist:**
+### **tourist Dashboard**
+![1](https://user-images.githubusercontent.com/63233862/159037911-a854fabf-7292-4a28-9e44-66242a7d25f3.png)
+### **package**
+![2](https://user-images.githubusercontent.com/63233862/159037988-94c1e832-20e4-498d-90bd-dee3e9b89481.png)
+### **booking page**
+![3](https://user-images.githubusercontent.com/63233862/159038065-366ad1c4-5563-4a38-b4a1-d18ea0521047.png)
+### **payment page**
+![3](https://user-images.githubusercontent.com/63233862/159038196-dbca21cd-0703-45c6-895f-f8e0041858b7.png)
+### ****
+![4)](https://user-images.githubusercontent.com/63233862/159038451-92c2a31a-493e-4ff6-b357-17332568b9a2.png)
+### **Online payment**
+![5](https://user-images.githubusercontent.com/63233862/159038476-d5b3196c-c5e0-461e-8606-bb84af2a11fe.png)
+### **after payment**
+![6](https://user-images.githubusercontent.com/63233862/159038501-0e61efa4-5f1b-4865-99f4-755c2dbb8c0f.png)
+
