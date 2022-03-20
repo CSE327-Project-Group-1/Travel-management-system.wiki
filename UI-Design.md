@@ -21,7 +21,7 @@
 ![6](https://user-images.githubusercontent.com/63233862/159038501-0e61efa4-5f1b-4865-99f4-755c2dbb8c0f.png)
 ### **Home Page**
 ![UI_HOME_PAGE](https://user-images.githubusercontent.com/81261350/159163393-839e3e86-e30e-4f84-92bd-2b62a9579f82.png)
-### **Tourist Login
+### **Tourist Login**
 ![Tourist_Login](https://user-images.githubusercontent.com/81261350/159163453-408cdd29-8e0f-43e8-a3f6-9de290985f3b.png)
-**
+
 
