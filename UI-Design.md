@@ -23,5 +23,15 @@
 ![UI_HOME_PAGE](https://user-images.githubusercontent.com/81261350/159163393-839e3e86-e30e-4f84-92bd-2b62a9579f82.png)
 ### **Tourist Login**
 ![Tourist_Login](https://user-images.githubusercontent.com/81261350/159163453-408cdd29-8e0f-43e8-a3f6-9de290985f3b.png)
+### **Tourist Profile**
+![Tourist_Profile](https://user-images.githubusercontent.com/81261350/159163515-f3132838-d0f1-4a3a-9229-70cdb95d2431.png)
+### **Guide Login**
+![Guide_Login](https://user-images.githubusercontent.com/81261350/159163541-67eb679a-4e2c-4cef-a89a-f9dc622ebf53.png)
+### **Guide Profile**
+![Guide's_Profile](https://user-images.githubusercontent.com/81261350/159163579-177863a1-a070-4107-b634-138ffa027e06.png)
+### **Restaurant Login**
+![Restaurant_Login](https://user-images.githubusercontent.com/81261350/159163601-6c6c9cb7-7a49-479a-8bad-4f193f962bf3.png)
+
+
 
 
