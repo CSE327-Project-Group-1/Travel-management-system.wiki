@@ -1,4 +1,4 @@
-### **### ******## **Restaurant:**
+### **Restaurant:**
 ### **Restaurant Dashboard:**
 ![Restaurant_dashboard](https://user-images.githubusercontent.com/89207587/159036864-51abcd91-bc87-450c-8117-6e3daa6a6bc3.png)
 ### **Add Food:**
