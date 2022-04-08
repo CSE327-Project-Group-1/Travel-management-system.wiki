@@ -6,9 +6,10 @@ We are using XAMPP and Laravel to run the server. Follow these steps given below
 ### **Using Laravel**
 * Using laravel as framework .
 Laravel Coding Standards
-The Elgentos Laravel Coding Standards packages adds coding standards for your Laravel proect. It is based on the generic MediaCT coding standards, but with framework specific changes made for Laravel.
+The Elgentos Laravel Coding Standards packages adds coding standards for your Laravel proect. 
+It is based on the generic MediaCT coding standards, but with framework specific changes made for Laravel.
 
-Installation
+## Installation## 
 To install this package, run the following Composer command in your project.
 
 composer require --dev elgentos/laravel-coding-standard
