@@ -101,11 +101,7 @@ Mr. X is a tourist guide. He guides the travelers to explore the tourist places.
 
 
 
-#### **Use story 7:**
-Ms. X has come to visit a tourist spot Y. She wants to enjoy her dinner at the hotel she’s staying at. But she’s not fond of the hotel food. She prefers food from restaurant M. But leaving so late at night to get dinner could be troublesome for her. What she can do is- 
-1. She can enter our website through her profile and choose restaurant M.
-2. She goes to restaurant M's menu and orders her dinner and pays the bill online. She chooses the home delivery option.
-3. The food gets delivered to her hotel reception. So, she can collect it from there or ask hotel staff to get it for her.
+
 
 #### **Use story 8:**
 Mr. X is a tourist who already has an account and would like to make the payment after booking a package Y. What he can do is-
