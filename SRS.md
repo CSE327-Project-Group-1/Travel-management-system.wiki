@@ -8,7 +8,6 @@ This website deals with the problems that a person faces when planning to go out
 ### **1.2 Intended Audience:**
 1. Everyone who loves traveling
 2. Travel agencies
-3. Restaurants
 4. Hotel managers.
 
 ### **1.3 Intended Use:**
@@ -29,8 +28,7 @@ Website hacking and unprotected web services are the main risks of this project.
 For our project, we are considering four user classes. They are-
 1. Traveler
 2. Hotel manager
-3. Travel agencies and 
-4. Restaurant manager
+3. Travel agencies
 
 Travelers and hotel managers are our primary users. Travel agencies and restaurant managers are the secondary classes. Here we’ll explain the characteristics of each user class.
 
@@ -42,11 +40,10 @@ Travelers and hotel managers are our primary users. Travel agencies and restaura
 **Secondary Users:**
 1. Travel agencies: For the ease of the travelers, we’ve included travel agencies in our service system. Travelers sometimes require more information regarding the places they plan to visit. Travel agencies can help them with this. They can answer all their queries online through our website. They can help travelers with providing travel routes and vehicles. If needed they can also provide travel guides if the traveler requests.
 
-2. Restaurant Manager: Restaurant managers will be in charge of providing the travelers with their food items. Travelers will choose from their menu dashboard and will make the purchase. The menu dashboard will provide details about their food and services. If they add any new food to their menu they can add, upload or update the menu. 
 
 
 ### **2.2 User Needs:**
-We have 4 types of user classes using our service. They all have different purposes and needs. The primary and most important class is the travelers. The whole concept of this website was to make the traveling experience more thrilling and enjoyable for the users. It’ll make traveling a lot easier considering travelers has to categorize a lot of necessities. They’ve to calculate the hotel booking cost, vacancy, weather, travel cost, food expense, and many other things.
+We have 4 types of user classes using our service. They all have different purposes and needs. The primary and most important class is the travelers. The whole concept of this website was to make the traveling experience more thrilling and enjoyable for the users. It’ll make traveling a lot easier considering travelers has to categorize a lot of necessities. They’ve to calculate the hotel booking cost, vacancy, weather, travel cost, and many other things.
 It’s quite hectic to gather all the information scattered all over. But from our website, the traveler can make a close range to an accurate guess of the whole cost they’ll need for a journey. All the facilities they’ll need will be gathered in one place. Our other users like hotel managers, restaurant managers, and travel agencies will get more customers by using our website. There will be less chance of scamming for all users. In short, this will be a platform that’ll cover the necessities of travelers by providing all the facilities needed for traveling. Similarly, the travel agencies, hotel managers, and restaurants will get more customers for their business.
 
 ### 2.3 Operating Environment:
@@ -102,11 +99,7 @@ Mr. X is a tourist guide. He guides the travelers to explore the tourist places.
 2. After signing up. he can now sign in to his account by providing his email and password. In his account he will see his profile. where he can upload his picture and give his personal information. He can update his personal information if it is needed
 3. In the account there is one dashboard where he will find his tour packages, he will see which traveler has hired him by tour packages
 
-#### **Use story 6:**
-Mr. X is a restaurant owner near city M. city M is a popular tourist spot nowadays. Lots of people come to visit this city every year, especially during the winter season. But due to having many competitors and the new online food services he seems to fall behind on attracting customers. But he can use our website to fill this gap. What he can do is-
-1. He can register to our website where he’ll have to create an account by providing necessary basic information about himself and his restaurant. He’ll need to sign up by providing his email id, password, phone number, restaurant location, personal address, etc.
-2. Once he gets registered to our website as a user, he’ll be able to present his menu to our website dashboard. He can add newer items, their price, and ingredients in the dashboard detail section. If needed they can add more and update the dashboard. If customers make an order through our website they’ll be notified through their account. 
-This way Mr. X will get customers through our source as well.
+
 
 #### **Use story 7:**
 Ms. X has come to visit a tourist spot Y. She wants to enjoy her dinner at the hotel she’s staying at. But she’s not fond of the hotel food. She prefers food from restaurant M. But leaving so late at night to get dinner could be troublesome for her. What she can do is- 
