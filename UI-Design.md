@@ -1,11 +1,3 @@
-### **Restaurant:**
-### **Restaurant Dashboard:**
-![Restaurant_dashboard](https://user-images.githubusercontent.com/89207587/159036864-51abcd91-bc87-450c-8117-6e3daa6a6bc3.png)
-### **Add Food:**
-![Add_food](https://user-images.githubusercontent.com/89207587/159036934-c9a0fe48-ffeb-4f5f-ab0b-35eec952655e.png)
-### **Restaurant Info:**
-![Restaurant_info](https://user-images.githubusercontent.com/89207587/159037065-eae161af-b3a5-4cb3-a44d-71e3de25311b.png)
-
 ## **Tourist:**
 ### **tourist Dashboard**
 ![1](https://user-images.githubusercontent.com/63233862/159037911-a854fabf-7292-4a28-9e44-66242a7d25f3.png)
@@ -29,9 +21,6 @@
 ![Guide_Login](https://user-images.githubusercontent.com/81261350/159163541-67eb679a-4e2c-4cef-a89a-f9dc622ebf53.png)
 ### **Guide Profile**
 ![Guide's_Profile](https://user-images.githubusercontent.com/81261350/159163579-177863a1-a070-4107-b634-138ffa027e06.png)
-### **Restaurant Login**
-![Restaurant_Login](https://user-images.githubusercontent.com/81261350/159163601-6c6c9cb7-7a49-479a-8bad-4f193f962bf3.png)
-
 
 
 ![register](https://user-images.githubusercontent.com/77881715/159167902-aa8b2e4a-5e6e-422c-8f9e-a9966e3e76db.png)
