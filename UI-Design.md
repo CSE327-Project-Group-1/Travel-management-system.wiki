@@ -24,5 +24,4 @@
 
 
 ![register](https://user-images.githubusercontent.com/77881715/159167902-aa8b2e4a-5e6e-422c-8f9e-a9966e3e76db.png)
-![resturant manager signup](https://user-images.githubusercontent.com/77881715/159167905-7bedcd98-57d9-4e2b-b7e9-5bebb036fa66.png)
 
