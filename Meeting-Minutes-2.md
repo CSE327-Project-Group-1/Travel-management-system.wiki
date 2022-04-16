@@ -1,7 +1,7 @@
 **Date/Locaion:**  20-Mar-2022, Discord 
 
 
-**Attendees:** Soumik (SK), Shithi (SI), Tazriana (TZ), Eusha (EU) Start Time: 8.00pm End Time: 9.10pm
+**Attendees:** Soumik (SK), Shithi (SI), Tazriana (TZ), Eusha (EU) 
 
 
 **Start Time:** 8.00pm End Time: 8.45pm
