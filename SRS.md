@@ -75,9 +75,9 @@ As a traveler. I wants to go on a trip with my family. Now, I can do:
 #### **Use story 2:**
 As a user I want a tourist service that can provide me with tour packages with different range of budget. A service that will help me find discount if I’m running on low budget.
 “Shohoj Bhromon” can make it possible with the following steps:
-1.	To have discount, first of all, user has to create an account using his name, email, address, phone number, password etc. If the user already has an account, he/she can’t have the discount offer.
-2.	User can find the description of many attractive places of Bangladesh in the travel management site and book one according to his/her budget.
-3.	User can book any of the packages without thinking too much about the budget, because he/she will get 15% discount on their first booking.
+1. To have discount, first of all, user has to create an account using his name, email, address, phone number, password etc. If the user already has an account, he/she can’t have the discount offer.
+2. User can find the description of many attractive places of Bangladesh in the travel management site and book one according to his/her budget.
+3. User can book any of the packages without thinking too much about the budget, because he/she will get 15% discount on their first booking.
 
 
 #### **Use story 3:**
