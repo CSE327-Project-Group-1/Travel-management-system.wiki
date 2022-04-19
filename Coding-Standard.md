@@ -53,4 +53,4 @@ In PHP, each nested statement (e.g., a statement following a "{" brace) should b
 
 
 
-
+ we used guiding from https://laravel.com/docs/9.x/routing this page. we have also provided the necessary documents to follow the coding standards.
