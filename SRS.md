@@ -83,27 +83,27 @@ As a user I want a tourist service that can provide me with tour packages with d
 #### **Use story 3:**
 As an owner of a travel management site, I require a service that can provide me with more tourists so I can flourish my business. A website where many types of tourists gather can help me grow my business. I can also gather information on the tourist’s demand, popular tourist choices, and other related issues.
 This is how “Shohoj Bhromon” can make it possible:
-a)	First of all, user have to create an account using my name, email, address, phone number, password etc. If any info isn’t fulfilling the requirements, he/she will be redirected to signup page again. If user successfully creates an account, he/she will be redirected to tourist dashboard where he will see options like search, profile, booking history etc.
-b)	If user already has an account, he/she can login simply using email and password. If he fails to login, he will be redirected to the login page again. If he successfully login, he will see tourist dashboard.
-c)	He can get transaction details from transactions table to calculate profits. 
-d)	He can get booking details from the database to pass those to the hotel and transport authority.  
+1. First of all, user have to create an account using my name, email, address, phone number, password etc. If any info isn’t fulfilling the requirements, he/she will be redirected to signup page again. If user successfully creates an account, he/she will be redirected to tourist dashboard where he will see options like search, profile, booking history etc.
+2. If user already has an account, he/she can login simply using email and password. If he fails to login, he will be redirected to the login page again. If he successfully login, he will see tourist dashboard.
+3. He can get transaction details from transactions table to calculate profits. 
+4. He can get booking details from the database to pass those to the hotel and transport authority.  
 
 
 #### **Use story 4:**
 As a rising tourist I need to find a travel management agency that can help me with preparing all the process. Looking for travel agencies separately can be time consuming.
 “Shohoj Bhromon” will provide with chances to pick out favorable travel agencies and this is how:
-a)	User will create an account by filling name, email, address, phone number, password etc.
-b)	Once he logs in to the website, he’ll be able to search for travel agencies and choose to his/her liking.
-c)	The travel agencies will have detail information about them in their profile. There will be also the review section of each agency. So user will know which agency will be a good choice.
-d)	User will be able to make online transactions and communication through the website.
+1. User will create an account by filling name, email, address, phone number, password etc.
+2. Once he logs in to the website, he’ll be able to search for travel agencies and choose to his/her liking.
+3. The travel agencies will have detail information about them in their profile. There will be also the review section of each agency. So user will know which agency will be a good choice.
+4. User will be able to make online transactions and communication through the website.
 
 
 #### **Use story 5:**
 As a tourist guide, I want a platform where I can find more jobs as tourist guide. It’s difficult to find a platform that gathers tourists and tourist guides together. 
 “Shohoj Bhromon” can make it happen:
-a)	At first, the guide has to sign up where he will provide his personal information for example - his name, address, phone number and email.
-b)	After signing up. he can now sign in to his account by providing his email and password. In his account he will see his profile. where he can upload his picture and give his personal information. He can update his personal information if it is needed
-c)	In the account there is one dashboard where he will find his tour packages, he will see which traveler has hired him by tour packages
+1. At first, the guide has to sign up where he will provide his personal information for example - his name, address, phone number and email.
+2. After signing up. he can now sign in to his account by providing his email and password. In his account he will see his profile. where he can upload his picture and give his personal information. He can update his personal information if it is needed
+3. In the account there is one dashboard where he will find his tour packages, he will see which traveler has hired him by tour packages
 
 
 
@@ -113,26 +113,26 @@ c)	In the account there is one dashboard where he will find his tour packages, h
 #### **Use story 6:**
 As a tourist, sometimes I need help from tourist guides. When I’m visiting a new place it’s hard to gather all the information regarding that place within a short time. If I’m not prepared properly for the tour, I won’t be able to enjoy it to the fullest. So, I may require a tourist guide.
 “Shohoj Bhromon” is a platform that can be a bridge for hiring tourist guides.
-a)	At first, tourist have to create an account using my name, email, address, phone number, password etc. 
-b)	once the tourist gets his own account he will be able to search for tourist guides available for a particular tourist spot.
-c)	Tourist will be able to see the guide’s profile where he/she’ll find the all the necessary information regarding the tourist. He/she will also be able to see the guide’s experience in his job. From the provided information tourist will be able to contact with them and make appointments.
-d)	Tourist will be able to share their thoughts and review on the tourist guide’s service. So the new tourists will be able to have an idea on the guide’s work experience.
+1. At first, tourist have to create an account using my name, email, address, phone number, password etc. 
+2. once the tourist gets his own account he will be able to search for tourist guides available for a particular tourist spot.
+3. Tourist will be able to see the guide’s profile where he/she’ll find the all the necessary information regarding the tourist. He/she will also be able to see the guide’s experience in his job. From the provided information tourist will be able to contact with them and make appointments.
+4. Tourist will be able to share their thoughts and review on the tourist guide’s service. So the new tourists will be able to have an idea on the guide’s work experience.
 
 #### **Use story 7:**
 As a hotel manager I want to promote my hotel to the tourists so that we have a lot of customers all over the season. An online platform where a lot of tourists gather for information and available packages can be a great asset for us to publicize and gain more tourists.
 “Shohoj Bhromon” can help to make that happen.
-a)	At first, the hotel manager has to create an account using his name, hotel email, hotel address, phone number, profile password etc. 
-b)	once the manager gets his account on the website, he will be able to promote his hotel through the website. It’ll work as a communication platform for the tourist and the hotel manager.
-c)	Hotel manager will be able to make online transaction by using the website. 
+1. At first, the hotel manager has to create an account using his name, hotel email, hotel address, phone number, profile password etc. 
+2. once the manager gets his account on the website, he will be able to promote his hotel through the website. It’ll work as a communication platform for the tourist and the hotel manager.
+3. Hotel manager will be able to make online transaction by using the website. 
 
 
 #### **Use story 8:**
 As a tourist I want to find a hotel that’ll be nearby to my touring spot. Whether I’m traveling alone, or with my family or friends I want a platform that can provide me with a service that helps me to book a hotel beforehand my travel. I would also like to know what other options can I have and whether I can get special tour packages. It would be better if I can directly communicate with a hotel employee who can answer all my questions. 
 “Shohoj Bhromon” can help with that.
-a)	At first, tourist has to create an account using his name, hotel email, hotel address, phone number, profile password etc. if the account already exists, he/she will have to login to the website first.
-b)	Tourist can look for a specific hotel manager’s contact info through the website. So that he/she can communicate and ask for the detailed information.
-c)	Tourist will be able to make booking to the hotel by communicating with the hotel manager.
-d)	Tourist will also be able to make online transactions to the hotel through the website. 
+1. At first, tourist has to create an account using his name, hotel email, hotel address, phone number, profile password etc. if the account already exists, he/she will have to login to the website first.
+2. Tourist can look for a specific hotel manager’s contact info through the website. So that he/she can communicate and ask for the detailed information.
+3. Tourist will be able to make booking to the hotel by communicating with the hotel manager.
+4. Tourist will also be able to make online transactions to the hotel through the website. 
 
 ### **3.2 Non-Functional Requirements:**
 1. **Performance:** We are building a dynamic website. we will make sure it has a great response time, perform faster than other websites.
